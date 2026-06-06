@@ -1,0 +1,141 @@
+================================================================================
+                        DIREITOS AUTORAIS — BCSoftware
+             Sistema de Controle de Estoque Fabril — BCSoftware Estoque
+================================================================================
+
+Copyright © 2026 BCSoftware. Todos os direitos reservados.
+
+--------------------------------------------------------------------------------
+TITULARIDADE
+--------------------------------------------------------------------------------
+
+Este software, incluindo mas não se limitando a todo o código-fonte, arquivos
+de configuração, documentação, scripts, esquemas de banco de dados, interfaces
+gráficas, arquitetura de sistema, fluxos de dados, diagramas e demais artefatos
+técnicos contidos neste repositório, é de propriedade exclusiva da empresa
+BCSoftware, doravante denominada "Titular".
+
+O sistema foi concebido, projetado e desenvolvido sob encomenda e é protegido
+pelas legislações de direitos autorais vigentes em Portugal e no Brasil,
+bem como por tratados internacionais de propriedade intelectual, incluindo:
+
+  - Lei n.º 27/2006 — Código do Direito de Autor e dos Direitos Conexos (Portugal)
+  - Lei nº 9.610/1998 — Lei de Direitos Autorais (Brasil)
+  - Convenção de Berna para a Proteção das Obras Literárias e Artísticas
+  - Acordo TRIPS — Aspectos dos Direitos de Propriedade Intelectual
+    Relacionados ao Comércio (OMC)
+  - Diretiva 2009/24/CE do Parlamento Europeu (proteção de programas de computador)
+
+--------------------------------------------------------------------------------
+USO PERMITIDO
+--------------------------------------------------------------------------------
+
+É expressamente PERMITIDO ao titular e seus colaboradores autorizados:
+
+  ✔ Usar, copiar, modificar e distribuir este software internamente
+  ✔ Criar obras derivadas para uso próprio da BCSoftware
+  ✔ Implantar o sistema em ambientes de produção da BCSoftware
+  ✔ Realizar auditorias técnicas e de segurança
+
+--------------------------------------------------------------------------------
+USO PROIBIDO
+--------------------------------------------------------------------------------
+
+É expressamente PROIBIDO a qualquer pessoa física ou jurídica, sem autorização
+prévia e expressa por escrito da BCSoftware:
+
+  ✖ Copiar, reproduzir ou redistribuir este software no todo ou em parte
+  ✖ Comercializar ou sublicenciar o software ou qualquer parte dele
+  ✖ Utilizar o código-fonte como base para produtos concorrentes
+  ✖ Remover ou alterar avisos de direitos autorais presentes no código
+  ✖ Realizar engenharia reversa com fins comerciais
+  ✖ Publicar, divulgar ou compartilhar o código-fonte sem autorização
+  ✖ Utilizar a marca "BCSoftware" ou logotipo sem autorização expressa
+
+--------------------------------------------------------------------------------
+CONSEQUÊNCIAS DO PLÁGIO E USO NÃO AUTORIZADO
+--------------------------------------------------------------------------------
+
+A violação dos direitos autorais aqui descritos sujeitará o infrator, seja
+pessoa física ou jurídica, às seguintes consequências legais:
+
+  1. ESFERA CIVIL
+     O infrator estará sujeito a ação de indenização por danos materiais e
+     morais, incluindo:
+     - Ressarcimento integral dos lucros cessantes
+     - Pagamento de royalties retroativos pelo período de uso indevido
+     - Indenização mínima de 3.000 salários-mínimos (art. 103 da Lei 9.610/98)
+       ou equivalente em euros conforme legislação portuguesa aplicável
+     - Custas processuais e honorários advocatícios
+
+  2. ESFERA CRIMINAL — BRASIL
+     Conforme o art. 184 do Código Penal Brasileiro e a Lei nº 9.610/1998:
+     - Violação de direitos autorais: detenção de 3 meses a 1 ano, ou multa
+     - Violação com fins lucrativos: reclusão de 2 a 4 anos, e multa
+     - Reprodução para fins comerciais: reclusão de 2 a 4 anos, e multa
+
+  3. ESFERA CRIMINAL — PORTUGAL
+     Conforme o Código do Direito de Autor (Lei n.º 27/2006) e o Código Penal:
+     - Usurpação de obra: pena de prisão até 3 anos ou pena de multa
+     - Contrafação com fins lucrativos: pena de prisão até 3 anos
+     - Aproveitamento de obra contrafeita: pena de prisão até 2 anos ou multa
+
+  4. MEDIDAS CAUTELARES
+     A BCSoftware reserva-se o direito de solicitar, sem aviso prévio:
+     - Medida cautelar de busca e apreensão dos materiais infratores
+     - Tutela inibitória para cessação imediata do uso não autorizado
+     - Bloqueio de plataformas e repositórios que hospedem o material
+     - Notificação de plataformas (GitHub, GitLab, npm, etc.) para remoção
+       do conteúdo via DMCA Takedown Notice
+
+  5. ÂMBITO INTERNACIONAL
+     Em casos de violação transnacional, a BCSoftware poderá acionar
+     mecanismos de proteção previstos no Acordo TRIPS e na Convenção de
+     Berna, com suporte jurídico em múltiplas jurisdições.
+
+--------------------------------------------------------------------------------
+AVISO DE MONITORAMENTO
+--------------------------------------------------------------------------------
+
+A BCSoftware utiliza ferramentas automatizadas de monitoramento de plágio
+de código-fonte, incluindo varreduras periódicas em repositórios públicos
+e privados, plataformas de desenvolvimento e marketplaces de software.
+
+Qualquer similaridade suspeita com este código será investigada e, se
+confirmada a infração, as medidas legais cabíveis serão imediatamente
+adotadas, independentemente do território onde ocorreu a violação.
+
+--------------------------------------------------------------------------------
+CONTATO PARA AUTORIZAÇÃO
+--------------------------------------------------------------------------------
+
+Para solicitar licença de uso, parcerias ou esclarecimentos:
+
+  Empresa:  BCSoftware
+  E-mail:   juridico@bcsoftware.com
+  E-mail:   contato@bcsoftware.com
+  Website:  https://www.bcsoftware.com
+
+Toda e qualquer autorização de uso deve ser concedida formalmente, por
+escrito e assinada pelo representante legal da BCSoftware. Autorizações
+verbais ou informais não têm validade legal.
+
+--------------------------------------------------------------------------------
+MARCA REGISTRADA
+--------------------------------------------------------------------------------
+
+"BCSoftware" e "BCSoftware Estoque" são marcas de titularidade da BCSoftware,
+registradas ou em processo de registro junto ao INPI (Brasil) e ao INPI
+Portugal. O uso não autorizado das marcas constitui infração independente
+dos direitos autorais aqui descritos, sujeitando o infrator às penalidades
+previstas na Lei nº 9.279/1996 (Brasil) e no Código da Propriedade Industrial
+Português (Decreto-Lei n.º 110/2018).
+
+--------------------------------------------------------------------------------
+
+          Este aviso não pode ser removido, alterado ou ocultado.
+       A remoção deste arquivo constitui, por si só, infração punível.
+
+================================================================================
+                    © 2026 BCSoftware — Todos os direitos reservados.
+================================================================================

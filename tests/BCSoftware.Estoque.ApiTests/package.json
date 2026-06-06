@@ -1,0 +1,29 @@
+{
+  "name": "bcestoque-api-tests",
+  "version": "1.1.0",
+  "description": "Testes de API — BCSoftware Estoque Fabril",
+  "main": "index.js",
+  "scripts": {
+    "test": "mocha 'tests/**/*.test.js' --recursive --timeout 30000 --exit --reporter mochawesome --reporter-options reportDir=reports,reportFilename=api-tests,overwrite=true,html=true,json=true",
+    "test:ci": "mocha 'tests/**/*.test.js' --recursive --timeout 30000 --exit --reporter min",
+    "test:auth": "mocha 'tests/auth/*.test.js' --timeout 30000 --exit",
+    "test:produtos": "mocha 'tests/produtos/*.test.js' --timeout 30000 --exit",
+    "test:estoque": "mocha 'tests/estoque/*.test.js' --timeout 30000 --exit",
+    "test:dashboard": "mocha 'tests/dashboard/*.test.js' --timeout 30000 --exit",
+    "test:relatorios": "mocha 'tests/relatorios/*.test.js' --timeout 30000 --exit",
+    "test:report": "npm test && open reports/api-tests.html"
+  },
+  "dependencies": {
+    "supertest": "^6.3.4",
+    "chai": "^4.4.1",
+    "mocha": "^10.3.0",
+    "mochawesome": "^7.1.3",
+    "mochawesome-merge": "^4.3.0",
+    "mochawesome-report-generator": "^6.2.0",
+    "dotenv": "^16.4.4",
+    "form-data": "^4.0.0"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}

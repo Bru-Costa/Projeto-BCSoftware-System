@@ -1,0 +1,33 @@
+﻿# .NET
+bin/
+obj/
+*.user
+*.suo
+.vs/
+*.swp
+TestResults/
+
+# Node
+node_modules/
+npm-debug.log
+reports/
+
+# Cypress
+cypress/videos/
+cypress/screenshots/
+
+# Ambiente
+.env
+!.env.example
+
+# Docker
+docker-compose.override.yml
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+logs/
